@@ -630,13 +630,12 @@
       "lastChecked": "2026-11-26"
     },
     {
-      "url": "https://docs.oracle.com/en-us/iaas/data-safe/doc/registering-oracle-database.html",
+      "url": "https://docs.oracle.com/en-us/iaas/data-safe/doc/target-database-registration.html",
       "sources": [
         "launchpad.html"
       ],
-      "statusCode": null,
-      "lastChecked": "2026-11-26",
-      "exemption": "Known broken historical reference: HTTP 404 confirmed by HEAD and GET on 2026-11-26. Retained in site content pending a separately reviewed replacement; do not rely on this reference."
+      "statusCode": 200,
+      "lastChecked": "2026-11-29"
     },
     {
       "url": "https://docs.oracle.com/en-us/iaas/data-safe/index.html",

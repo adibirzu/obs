@@ -43,6 +43,18 @@ test('external links are discovered across source files and governed by dated HT
   assert.ok(sourceRegister.sources.every(source => source.lastChecked === registry.checkedAt));
 });
 
+// The launchpad's public outgoing-link contract must retire this confirmed 404.
+test('Data Safe registration no longer publishes or exempts the retired 404 URL', async () => {
+  const retiredUrl = 'https://docs.oracle.com/en-us/iaas/data-safe/doc/registering-oracle-database.html';
+  const discovered = await discoverExternalLinks({ rootUrl: root });
+  const record = checkedInRegistry.links.find(link => link.url === retiredUrl);
+
+  assert.deepEqual({
+    publishedSources: discovered.find(link => link.url === retiredUrl)?.sources ?? [],
+    maskingExemption: record?.exemption ?? null,
+  }, { publishedSources: [], maskingExemption: null });
+});
+
 test('external link registry rejects malformed, stale, drifting, and orphaned records', () => {
   const discovered = [
     { url: 'https://new.example.test/', sources: ['README.md'] },
