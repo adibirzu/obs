@@ -23,18 +23,18 @@ Updated: 2026-12-14 from `main` at `fd36e9c6c87241854a9c6c73a33c845d999c6834`. F
 - Open PRs:
   - none
 - Open issues (up to 10):
-  - #13 Link records go stale after 30 days — schedule a governance link refresh (next failure ~2026-12-03) https://github.com/adibirzu/obs/issues/13
-  - #12 governance test: restore per-source registry membership and verifiedOn checks https://github.com/adibirzu/obs/issues/12
-  - #11 governance:refresh-links should re-probe links marked known-broken https://github.com/adibirzu/obs/issues/11
-  - #10 Fix or remove 7 dead GitHub links (HTTP 404) kept as known-broken https://github.com/adibirzu/obs/issues/10
-  - #7 guide.js: add a null guard before collapsing #atlas-library https://github.com/adibirzu/obs/issues/7
-  - #6 AI Starter Kit: validate the no-JS fallback node list against the diagram data https://github.com/adibirzu/obs/issues/6
-  - #5 AI Starter Kit: add smoke coverage for the ≥1600 px layout https://github.com/adibirzu/obs/issues/5
-  - #4 AI Starter Kit: diagram scrolls horizontally by a few px at 1280–1599 px viewports https://github.com/adibirzu/obs/issues/4
+  - #13 Link records go stale after 30 days — schedule a governance link refresh (next failure ~2026-12-03)
+  - #12 governance test: restore per-source registry membership and verifiedOn checks
+  - #11 governance:refresh-links should re-probe links marked known-broken
+  - #10 Fix or remove 7 dead GitHub links (HTTP 404) kept as known-broken
+  - #7 guide.js: add a null guard before collapsing #atlas-library
+  - #6 AI Starter Kit: validate the no-JS fallback node list against the diagram data
+  - #5 AI Starter Kit: add smoke coverage for the ≥1600 px layout
+  - #4 AI Starter Kit: diagram scrolls horizontally by a few px at 1280–1599 px viewports
 
 ## Resume
 ```sh
-git clone https://github.com/adibirzu/obs.git && cd obs
+gh repo clone adibirzu/obs && cd obs
 npm install
 npm run lint
 npm run test
