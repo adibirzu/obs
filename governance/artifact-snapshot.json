@@ -5,7 +5,7 @@
   "files": [
     {
       "path": "assets/diagrams/interlocks-documented/end-to-end-documented.drawio",
-      "sha256": "251503affe488bfb36f332755a12a238b38e55660a5fb194ca39b7f365a97c52"
+      "sha256": "b96e2057a38b848c3b726a807e0ae220de2975bf7c4fef9e68e16a8977a849f0"
     },
     {
       "path": "assets/diagrams/interlocks-documented/end-to-end-documented.excalidraw",
@@ -13,7 +13,7 @@
     },
     {
       "path": "assets/diagrams/interlocks-documented/iam-governance-documented.drawio",
-      "sha256": "8084606c06f1f9d93cbb08288e0b9bd98aa72c8fe3e63d527f300f90a7a6696a"
+      "sha256": "05a5950f1f7980056c2b331d98ac4ba8467d48787402f68f5528c22d954462ff"
     },
     {
       "path": "assets/diagrams/interlocks-documented/iam-governance-documented.excalidraw",
@@ -21,7 +21,7 @@
     },
     {
       "path": "assets/diagrams/interlocks-documented/landing-zone-documented.drawio",
-      "sha256": "b98b0410c95ca81edc2cd4d72a2683c44a95d9cdac7ea9e8c653811b0d8cb8a4"
+      "sha256": "40397fcd35020e2f72517c8ce367a1f36b9dc97d5983121b57fba41b4f4fdd41"
     },
     {
       "path": "assets/diagrams/interlocks-documented/landing-zone-documented.excalidraw",
@@ -29,7 +29,7 @@
     },
     {
       "path": "assets/diagrams/interlocks-documented/network-documented.drawio",
-      "sha256": "2f12dffadfa44f454aa7ba38f084b4ccc6d7c1bd31e7b69731282eb9c1d0a932"
+      "sha256": "ca3085da86bfcfc4f8c32cc8cae056bc9bc02bb710bb3722cedc0014874f4586"
     },
     {
       "path": "assets/diagrams/interlocks-documented/network-documented.excalidraw",
@@ -37,7 +37,7 @@
     },
     {
       "path": "assets/diagrams/interlocks-documented/operations-lifecycle-documented.drawio",
-      "sha256": "bea6d5cb24706738d08d7f57397c599f852093d3419b165c3d1acf6c269aa1ed"
+      "sha256": "45d34b98efbf5827dcc6c14c09a1f99f5af08ff6906db66aa22320912d585d13"
     },
     {
       "path": "assets/diagrams/interlocks-documented/operations-lifecycle-documented.excalidraw",
@@ -45,7 +45,7 @@
     },
     {
       "path": "assets/diagrams/interlocks-documented/security-documented.drawio",
-      "sha256": "b6315a1ba247bfce796f04473964f82b4cf8d40451e26f42a0afaeac7ff04be7"
+      "sha256": "5924137c21fbbeae507cb565100fa9ba27bb9c2cbb7f5b75a1259b64c818aa22"
     },
     {
       "path": "assets/diagrams/interlocks-documented/security-documented.excalidraw",
@@ -149,7 +149,7 @@
     },
     {
       "path": "assets/diagrams/oci-observability-service-interlocks-documented.drawio",
-      "sha256": "b9fc3ac22bedfebc4efa9c1732ab10c0aabf79eebd898941ded59e6c80f6f73a"
+      "sha256": "ccb4434cd3fd5c2dc613d4289f010373c64adf4e58b3eb6c39e55331005edeb6"
     },
     {
       "path": "assets/diagrams/oci-observability-service-interlocks-infographic.drawio",
@@ -649,7 +649,7 @@
     },
     {
       "path": "assets/interlocks/documentation-sources.json",
-      "sha256": "37d65dcfa532b96ae86015058eb049f4815eaddc7e96094b3e1e8a8dcccb98eb"
+      "sha256": "965e552ff0eaf563511d5bc8aa7c6ef49f37332b9e233486472600e72d3748a5"
     }
   ]
 }
